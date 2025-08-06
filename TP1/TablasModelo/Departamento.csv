@@ -1,0 +1,529 @@
+id_departamento,nombre_depto,id_provincia
+6515.0,Malvinas Argentinas,6.0
+6084.0,Benito Juárez,6.0
+6224.0,Chivilcoy,6.0
+6861.0,Vicente López,6.0
+6091.0,Berazategui,6.0
+6406.0,Hipólito Yrigoyen,6.0
+6280.0,General Alvarado,6.0
+6266.0,Exaltación de la Cruz,6.0
+6648.0,Presidente Perón,6.0
+14070.0,Minas,14.0
+14056.0,Juárez Celman,14.0
+18035.0,Curuzú Cuatiá,18.0
+18084.0,Ituzaingó,18.0
+22021.0,Comandante Fernández,22.0
+26070.0,Paso de Indios,26.0
+30015.0,Concordia,30.0
+30113.0,Villaguay,30.0
+38014.0,El Carmen,38.0
+38056.0,San Antonio,38.0
+46084.0,General Ortiz de Ocampo,46.0
+54105.0,San Javier,54.0
+62042.0,General Roca,62.0
+66049.0,General Güemes,66.0
+66133.0,Rivadavia,66.0
+66084.0,La Candelaria,66.0
+70098.0,Santa Lucía,70.0
+70028.0,Capital,70.0
+70014.0,Angaco,70.0
+78049.0,Río Chico,78.0
+82084.0,Rosario,82.0
+82105.0,San Jerónimo,82.0
+86056.0,Copo,86.0
+6351.0,General Pinto,6.0
+6392.0,General Villegas,6.0
+6638.0,Pilar,6.0
+6630.0,Pila,6.0
+6553.0,Monte Hermoso,6.0
+14175.0,Tulumba,14.0
+26077.0,Rawson,26.0
+30008.0,Colón,30.0
+34056.0,Pirané,34.0
+34007.0,Bermejo,34.0
+38063.0,San Pedro,38.0
+42056.0,Chapaleufú,42.0
+42035.0,Conhelo,42.0
+50091.0,San Carlos,50.0
+54049.0,General Manuel Belgrano,54.0
+70056.0,Jáchal,70.0
+86077.0,General Taboada,86.0
+86168.0,Salavina,86.0
+86147.0,Río Hondo,86.0
+86182.0,Sarmiento,86.0
+90112.0,Trancas,90.0
+6476.0,Lobería,6.0
+6686.0,Rojas,6.0
+6679.0,Rivadavia,6.0
+6651.0,Puan,6.0
+6616.0,Pellegrini,6.0
+6707.0,Saladillo,6.0
+18007.0,Bella Vista,18.0
+18105.0,Mercedes,18.0
+18161.0,San Roque,18.0
+22014.0,Bermejo,22.0
+22007.0,Almirante Brown,22.0
+22098.0,Mayor Luis J. Fontana,22.0
+22063.0,General Güemes,22.0
+22043.0,Fray Justo Santa María de Oro,22.0
+26098.0,Tehuelches,26.0
+30088.0,San Salvador,30.0
+30042.0,Feliciano,30.0
+42049.0,Chalileo,42.0
+42070.0,Guatraché,42.0
+46112.0,Rosario Vera Peñaloza,46.0
+50035.0,Junín,50.0
+54084.0,Montecarlo,54.0
+54070.0,Leandro N. Alem,54.0
+58112.0,Zapala,58.0
+58070.0,Los Lagos,58.0
+62077.0,San Antonio,62.0
+62070.0,Pilcaniyeu,62.0
+66063.0,Guachipas,66.0
+66042.0,Chicoana,66.0
+70007.0,Albardón,70.0
+78021.0,Güer Aike,78.0
+82028.0,Constitución,82.0
+86161.0,Robles,86.0
+86119.0,Moreno,86.0
+86042.0,Belgrano,86.0
+90105.0,Tafí Viejo,90.0
+90028.0,Famaillá,90.0
+90035.0,Graneros,90.0
+6408.0,Hurlingham,6.0
+6778.0,San Vicente,6.0
+6175.0,Colón,6.0
+6588.0,9 de Julio,6.0
+6658.0,Quilmes,6.0
+6805.0,Tigre,6.0
+6021.0,Alberti,6.0
+6448.0,Laprida,6.0
+6277.0,Florentino Ameghino,6.0
+14042.0,General San Martín,14.0
+14182.0,Unión,14.0
+18063.0,General Paz,18.0
+18147.0,San Martín,18.0
+22091.0,Maipú,22.0
+26049.0,Gastre,26.0
+30035.0,Federal,30.0
+46056.0,Ángel Vicente Peñaloza,46.0
+50105.0,San Rafael,50.0
+58091.0,Pehuenches,58.0
+66154.0,San Carlos,66.0
+70077.0,Rawson,70.0
+70035.0,Caucete,70.0
+82133.0,Vera,82.0
+86154.0,Rivadavia,86.0
+90021.0,Chicligasta,90.0
+6371.0,General San Martín,6.0
+6560.0,Moreno,6.0
+6609.0,Pehuajó,6.0
+6385.0,General Viamonte,6.0
+6231.0,Daireaux,6.0
+6581.0,Necochea,6.0
+6847.0,Tres Lomas,6.0
+6784.0,Suipacha,6.0
+10021.0,Andalgalá,10.0
+14168.0,Totoral,14.0
+14084.0,Presidente Roque Sáenz Peña,14.0
+26007.0,Biedma,26.0
+42084.0,Lihuel Calel,42.0
+46105.0,Independencia,46.0
+50070.0,Maipú,50.0
+54112.0,San Pedro,54.0
+58077.0,Minas,58.0
+62091.0,25 de Mayo,62.0
+66021.0,Cafayate,66.0
+66098.0,La Viña,66.0
+66161.0,Santa Victoria,66.0
+70042.0,Chimbas,70.0
+70049.0,Iglesia,70.0
+70021.0,Calingasta,70.0
+86189.0,Silípica,86.0
+86084.0,Guasayán,86.0
+90014.0,Cruz Alta,90.0
+6049.0,Azul,6.0
+6497.0,Luján,6.0
+6410.0,Ituzaingó,6.0
+6238.0,Dolores,6.0
+6028.0,Almirante Brown,6.0
+6714.0,Salto,6.0
+6140.0,Capitán Sarmiento,6.0
+6539.0,Merlo,6.0
+6287.0,General Alvear,6.0
+6301.0,General Belgrano,6.0
+10049.0,Capital,10.0
+10098.0,Santa Rosa,10.0
+10105.0,Tinogasta,10.0
+10014.0,Ancasti,10.0
+14105.0,Río Primero,14.0
+18168.0,Santo Tomé,18.0
+30070.0,La Paz,30.0
+34028.0,Matacos,34.0
+50063.0,Luján de Cuyo,50.0
+54098.0,San Ignacio,54.0
+70112.0,Ullum,70.0
+74014.0,Belgrano,74.0
+78028.0,Lago Argentino,78.0
+78014.0,Deseado,78.0
+86035.0,Banda,86.0
+86175.0,San Martín,86.0
+6602.0,Patagones,6.0
+6462.0,Leandro N. Alem,6.0
+6154.0,Carlos Tejedor,6.0
+6623.0,Pergamino,6.0
+6420.0,La Costa,6.0
+14028.0,Cruz del Eje,14.0
+18091.0,Lavalle,18.0
+18154.0,San Miguel,18.0
+18175.0,Sauce,18.0
+22161.0,Tapenagá,22.0
+22028.0,Chacabuco,22.0
+22036.0,12 de Octubre,22.0
+38094.0,Tilcara,38.0
+42126.0,Rancul,42.0
+42105.0,Maracó,42.0
+42042.0,Curacó,42.0
+46021.0,Castro Barros,46.0
+46042.0,Chilecito,46.0
+46028.0,General Felipe Varela,46.0
+50007.0,Capital,50.0
+54007.0,Apóstoles,54.0
+54119.0,25 de Mayo,54.0
+54014.0,Cainguás,54.0
+58035.0,Confluencia,58.0
+58042.0,Chos Malal,58.0
+58007.0,Aluminé,58.0
+58049.0,Huiliches,58.0
+66119.0,Molinos,66.0
+66056.0,General José de San Martín,66.0
+66126.0,Orán,66.0
+66070.0,Iruya,66.0
+70070.0,Pocito,70.0
+70133.0,Zonda,70.0
+82014.0,Caseros,82.0
+86028.0,Avellaneda,86.0
+86014.0,Alberdi,86.0
+86070.0,Figueroa,86.0
+6854.0,25 de Mayo,6.0
+6126.0,Campana,6.0
+6826.0,Trenque Lauquen,6.0
+6161.0,Carmen de Areco,6.0
+6505.0,Magdalena,6.0
+6274.0,Florencio Varela,6.0
+6434.0,Lanús,6.0
+6147.0,Carlos Casares,6.0
+6329.0,General Las Heras,6.0
+6756.0,San Isidro,6.0
+10042.0,Capayán,10.0
+14014.0,Capital,14.0
+14091.0,Punilla,14.0
+14140.0,San Justo,14.0
+14126.0,San Alberto,14.0
+14133.0,San Javier,14.0
+18070.0,Goya,18.0
+18119.0,Paso de los Libres,18.0
+22056.0,General Donovan,22.0
+26021.0,Escalante,26.0
+26035.0,Futaleufú,26.0
+34042.0,Pilagás,34.0
+42021.0,Capital,42.0
+42077.0,Hucal,42.0
+50077.0,Malargüe,50.0
+62056.0,Ñorquinco,62.0
+66105.0,Los Andes,66.0
+66112.0,Metán,66.0
+78007.0,Corpen Aike,78.0
+90042.0,Juan Bautista Alberdi,90.0
+6322.0,General La Madrid,6.0
+6483.0,Lobos,6.0
+6742.0,San Cayetano,6.0
+10084.0,Pomán,10.0
+10035.0,Belén,10.0
+10056.0,El Alto,10.0
+14147.0,Santa María,14.0
+14161.0,Tercero Arriba,14.0
+18140.0,San Luis del Palmar,18.0
+18112.0,Monte Caseros,18.0
+22049.0,General Belgrano,22.0
+22168.0,25 de Mayo,22.0
+26028.0,Florentino Ameghino,26.0
+30056.0,Gualeguaychú,30.0
+30028.0,Federación,30.0
+34021.0,Laishi,34.0
+34063.0,Ramón Lista,34.0
+42147.0,Trenel,42.0
+42028.0,Catriló,42.0
+42014.0,Caleu Caleu,42.0
+46014.0,Capital,46.0
+46049.0,Famatina,46.0
+46035.0,Chamical,46.0
+50056.0,Lavalle,50.0
+54021.0,Candelaria,54.0
+58084.0,Ñorquín,58.0
+58014.0,Añelo,58.0
+62035.0,El Cuy,62.0
+74021.0,Coronel Pringles,74.0
+82126.0,San Martín,82.0
+82112.0,San Justo,82.0
+86091.0,Jiménez,86.0
+90119.0,Yerba Buena,90.0
+6357.0,General Pueyrredón,6.0
+6203.0,Coronel Suárez,6.0
+6749.0,San Fernando,6.0
+6665.0,Ramallo,6.0
+6014.0,Adolfo Gonzales Chaves,6.0
+6693.0,Roque Pérez,6.0
+6182.0,Coronel de Marina Leonardo Rosales,6.0
+6056.0,Bahía Blanca,6.0
+6466.0,Lezama,6.0
+6469.0,Lincoln,6.0
+6336.0,General Lavalle,6.0
+6812.0,Tordillo,6.0
+10070.0,La Paz,10.0
+10091.0,Santa María,10.0
+14049.0,Ischilín,14.0
+18014.0,Berón de Astrada,18.0
+22140.0,San Fernando,22.0
+22133.0,Quitilipi,22.0
+22119.0,Presidencia de la Plaza,22.0
+26056.0,Languiñeo,26.0
+26091.0,Sarmiento,26.0
+34014.0,Formosa,34.0
+38021.0,Dr. Manuel Belgrano,38.0
+38028.0,Humahuaca,38.0
+42133.0,Realicó,42.0
+42119.0,Quemú Quemú,42.0
+42098.0,Loventué,42.0
+42140.0,Toay,42.0
+46007.0,Arauco,46.0
+46070.0,General Juan Facundo Quiroga,46.0
+50042.0,La Paz,50.0
+58028.0,Collón Curá,58.0
+70119.0,Valle Fértil,70.0
+74063.0,Libertador General San Martín,74.0
+78035.0,Lago Buenos Aires,78.0
+82056.0,Iriondo,82.0
+90084.0,Capital,90.0
+90007.0,Burruyacú,90.0
+90070.0,Monteros,90.0
+90091.0,Simoca,90.0
+6412.0,José C. Paz,6.0
+6770.0,San Pedro,6.0
+6791.0,Tandil,6.0
+6547.0,Monte,6.0
+6441.0,La Plata,6.0
+6105.0,Bolívar,6.0
+6070.0,Baradero,6.0
+6168.0,Castelli,6.0
+14119.0,Río Segundo,14.0
+14098.0,Río Cuarto,14.0
+22077.0,Libertad,22.0
+22084.0,Libertador General San Martín,22.0
+38035.0,Ledesma,38.0
+42007.0,Atreucó,42.0
+46098.0,Vinchina,46.0
+46091.0,General San Martín,46.0
+54056.0,Guaraní,54.0
+62014.0,Avellaneda,62.0
+66140.0,Rosario de la Frontera,66.0
+66147.0,Rosario de Lerma,66.0
+74028.0,Chacabuco,74.0
+82070.0,Las Colonias,82.0
+82063.0,La Capital,82.0
+82098.0,San Javier,82.0
+86021.0,Atamisqui,86.0
+6882.0,Zárate,6.0
+6840.0,Tres de Febrero,6.0
+6875.0,Villarino,6.0
+6270.0,Ezeiza,6.0
+6525.0,Marcos Paz,6.0
+6189.0,Coronel Dorrego,6.0
+6511.0,Maipú,6.0
+6518.0,Mar Chiquita,6.0
+6364.0,General Rodríguez,6.0
+6455.0,Las Flores,6.0
+6399.0,Guaminí,6.0
+6868.0,Villa Gesell,6.0
+14021.0,Colón,14.0
+14154.0,Sobremonte,14.0
+14112.0,Río Seco,14.0
+18021.0,Capital,18.0
+22112.0,O'Higgins,22.0
+22147.0,San Lorenzo,22.0
+22039.0,2 de Abril,22.0
+26105.0,Telsen,26.0
+30077.0,Nogoyá,30.0
+30105.0,Victoria,30.0
+30098.0,Uruguay,30.0
+38070.0,Santa Bárbara,38.0
+38098.0,Tumbaya,38.0
+38084.0,Susques,38.0
+38077.0,Santa Catalina,38.0
+42091.0,Limay Mahuida,42.0
+46077.0,General Lamadrid,46.0
+46063.0,General Belgrano,46.0
+50098.0,San Martín,50.0
+50084.0,Rivadavia,50.0
+54091.0,Oberá,54.0
+54035.0,Concepción,54.0
+58098.0,Picún Leufú,58.0
+62084.0,Valcheta,62.0
+62049.0,9 de Julio,62.0
+70105.0,Sarmiento,70.0
+74035.0,General Pedernera,74.0
+82049.0,General Obligado,82.0
+82007.0,Belgrano,82.0
+82119.0,San Lorenzo,82.0
+86133.0,Pellegrini,86.0
+86049.0,Capital,86.0
+90049.0,La Cocha,90.0
+6427.0,La Matanza,6.0
+6760.0,San Miguel,6.0
+6218.0,Chascomús,6.0
+6833.0,Tres Arroyos,6.0
+6260.0,Esteban Echeverría,6.0
+6308.0,General Guido,6.0
+6819.0,Tornquist,6.0
+10007.0,Ambato,10.0
+10077.0,Paclín,10.0
+10028.0,Antofagasta de la Sierra,10.0
+14063.0,Marcos Juárez,14.0
+18042.0,Empedrado,18.0
+18049.0,Esquina,18.0
+18028.0,Concepción,18.0
+30049.0,Gualeguay,30.0
+34035.0,Patiño,34.0
+34049.0,Pilcomayo,34.0
+38105.0,Valle Grande,38.0
+38112.0,Yavi,38.0
+42063.0,Chical Co,42.0
+46126.0,Sanagasta,46.0
+50049.0,Las Heras,50.0
+50119.0,Tunuyán,50.0
+54042.0,Eldorado,54.0
+62028.0,Conesa,62.0
+62007.0,Adolfo Alsina,62.0
+66007.0,Anta,66.0
+66014.0,Cachi,66.0
+70084.0,Rivadavia,70.0
+70126.0,25 de Mayo,70.0
+74049.0,Junín,74.0
+86112.0,Mitre,86.0
+86105.0,Loreto,86.0
+6700.0,Saavedra,6.0
+6063.0,Balcarce,6.0
+6196.0,Coronel Pringles,6.0
+6134.0,Cañuelas,6.0
+6735.0,San Antonio de Areco,6.0
+6532.0,Mercedes,6.0
+6343.0,General Paz,6.0
+6574.0,Navarro,6.0
+6210.0,Chacabuco,6.0
+6245.0,Ensenada,6.0
+6728.0,San Andrés de Giles,6.0
+6294.0,General Arenales,6.0
+14077.0,Pocho,14.0
+18133.0,San Cosme,18.0
+18056.0,General Alvear,18.0
+18126.0,Saladas,18.0
+22126.0,1º de Mayo,22.0
+38042.0,Palpalá,38.0
+42154.0,Utracán,42.0
+50021.0,Godoy Cruz,50.0
+50112.0,Santa Rosa,50.0
+50014.0,General Alvear,50.0
+50126.0,Tupungato,50.0
+54028.0,Capital,54.0
+54077.0,Libertador General San Martín,54.0
+58105.0,Picunches,58.0
+58063.0,Loncopué,58.0
+58021.0,Catán Lil,58.0
+66077.0,La Caldera,66.0
+70091.0,San Martín,70.0
+74056.0,Juan Martín de Pueyrredón,74.0
+74007.0,Ayacucho,74.0
+82091.0,San Cristóbal,82.0
+86007.0,Aguirre,86.0
+86098.0,Juan Felipe Ibarra,86.0
+6413.0,Junín,6.0
+6315.0,General Juan Madariaga,6.0
+6077.0,Arrecifes,6.0
+6490.0,Lomas de Zamora,6.0
+6595.0,Olavarría,6.0
+6672.0,Rauch,6.0
+6252.0,Escobar,6.0
+10063.0,Fray Mamerto Esquiú,10.0
+10112.0,Valle Viejo,10.0
+14007.0,Calamuchita,14.0
+18098.0,Mburucuyá,18.0
+18077.0,Itatí,18.0
+22070.0,Independencia,22.0
+22154.0,Sargento Cabral,22.0
+26014.0,Cushamen,26.0
+30063.0,Islas del Ibicuy,30.0
+30084.0,Paraná,30.0
+38007.0,Cochinoca,38.0
+38049.0,Rinconada,38.0
+42112.0,Puelén,42.0
+46119.0,San Blas de Los Sauces,46.0
+54063.0,Iguazú,54.0
+62021.0,Bariloche,62.0
+62063.0,Pichi Mahuida,62.0
+66028.0,Capital,66.0
+66035.0,Cerrillos,66.0
+66091.0,La Poma,66.0
+70063.0,9 de Julio,70.0
+82042.0,General López,82.0
+82077.0,9 de Julio,82.0
+82021.0,Castellanos,82.0
+82035.0,Garay,82.0
+86140.0,Quebrachos,86.0
+86126.0,Ojo de Agua,86.0
+90098.0,Tafí del Valle,90.0
+90056.0,Leales,90.0
+6568.0,Morón,6.0
+6655.0,Punta Indio,6.0
+6112.0,Bragado,6.0
+6119.0,Brandsen,6.0
+6763.0,San Nicolás,6.0
+6035.0,Avellaneda,6.0
+6798.0,Tapalqué,6.0
+6007.0,Adolfo Alsina,6.0
+6098.0,Berisso,6.0
+6042.0,Ayacucho,6.0
+6721.0,Salliqueló,6.0
+6644.0,Pinamar,6.0
+14035.0,General Roca,14.0
+22105.0,9 de Julio,22.0
+26042.0,Gaiman,26.0
+26084.0,Río Senguer,26.0
+26063.0,Mártires,26.0
+30021.0,Diamante,30.0
+30091.0,Tala,30.0
+50028.0,Guaymallén,50.0
+58056.0,Lácar,58.0
+74042.0,Gobernador Dupuy,74.0
+78042.0,Magallanes,78.0
+86063.0,Choya,86.0
+90077.0,Río Chico,90.0
+90063.0,Lules,90.0
+2104.0,Comuna 4,2.0
+2113.0,Comuna 13,2.0
+2109.0,Comuna 9,2.0
+2101.0,Comuna 1,2.0
+2111.0,Comuna 11,2.0
+2103.0,Comuna 3,2.0
+2105.0,Comuna 5,2.0
+2110.0,Comuna 10,2.0
+2102.0,Comuna 2,2.0
+2107.0,Comuna 7,2.0
+2115.0,Comuna 15,2.0
+2114.0,Comuna 14,2.0
+2112.0,Comuna 12,2.0
+2108.0,Comuna 8,2.0
+2106.0,Comuna 6,2.0
+94007.0,RIO GRANDE,94.0
+94014.0,USHUAIA,94.0
+94028.0,ANTARTIDA ARGENTINA,94.0
+94011.0,TOLHUIN,94.0
